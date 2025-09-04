@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythonApplication1", "PythonApplication1.pyproj", "{ACF5E5F9-A15D-47F9-8104-ACF9FA8AD03F}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythonApplication2", "..\PythonApplication2\PythonApplication2.pyproj", "{386EDF41-9068-48FF-964A-0312934CC2AA}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythonApplication3", "..\PythonApplication3\PythonApplication3.pyproj", "{A8F34604-C85B-4462-8908-12C8127BF156}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythonApplication4", "..\PythonApplication4\PythonApplication4.pyproj", "{4BC460DF-9328-4205-B96A-F4D4E6D37B2A}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ia de malware", "..\ia de malware\ia de malware.pyproj", "{0A544419-B5C1-4773-B697-48E11B2ED928}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ACF5E5F9-A15D-47F9-8104-ACF9FA8AD03F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACF5E5F9-A15D-47F9-8104-ACF9FA8AD03F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{386EDF41-9068-48FF-964A-0312934CC2AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{386EDF41-9068-48FF-964A-0312934CC2AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8F34604-C85B-4462-8908-12C8127BF156}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8F34604-C85B-4462-8908-12C8127BF156}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BC460DF-9328-4205-B96A-F4D4E6D37B2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BC460DF-9328-4205-B96A-F4D4E6D37B2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A544419-B5C1-4773-B697-48E11B2ED928}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A544419-B5C1-4773-B697-48E11B2ED928}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58BCEC13-4B8F-45D2-8906-48D977461B19}
+	EndGlobalSection
+EndGlobal
